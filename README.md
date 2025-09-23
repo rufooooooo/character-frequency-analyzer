@@ -1,6 +1,6 @@
-A simple yet powerful Python script that finds the most repeated character in any given sentence. 🎯 
+### A simple yet powerful Python script that finds the most repeated character in any given sentence. 🎯 
 
-✨ Features
+## ✨ Features
 
 🔢 Character Frequency Counting: Counts occurrences of each character
 
